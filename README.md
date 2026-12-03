@@ -1,72 +1,40 @@
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=albayrakburak&abbreviated=true" alt="albayrakburak" /> 
-</p>
+# Hi, I'm Burak Albayrak
 
-<img align="right" alt="GIF" src="https://user-images.githubusercontent.com/78233904/188205396-a5c13fce-8e92-4d67-b10f-f8c9b87e3192.gif" width="380"/>
+**Software Developer · .NET, Flutter, Web & Automation**  
+Based in Ankara, Türkiye. I develop business software and independent products across desktop, web, mobile and games.
 
-<h1 align="center">Burak Albayrak</h1>
-<h3 align="center">Software Developer & Product Builder</h3>
+My professional work includes C#/.NET applications, WPF, DevExpress XAF/Blazor, database-backed workflows and browser automation. Alongside that work, I build personal projects with Flutter, Java/Spring Boot, Go and React, taking features from interface and API design through integration and release preparation.
 
----
+[LinkedIn](https://www.linkedin.com/in/burak-albayrakk/) · [Public repositories](https://github.com/AlbayrakBurak?tab=repositories)
 
-## 🚀 About Me
+## Selected projects
 
-I am a **Software Developer focused on building real, scalable and intelligent products**.
+| Project | Focus | What to explore |
+| --- | --- | --- |
+| [VeysHub](https://github.com/AlbayrakBurak/VeysHub) | Java 21, Spring Boot, PostgreSQL, React/TypeScript | Company and project management, Kanban workflows, financial summaries and a separate REST API |
+| [Vowly](https://github.com/AlbayrakBurak/vowly) | Flutter, Go, Supabase/PostgreSQL | Habit check-ins, group accountability, notification rules and documented release gates |
+| [ReplyVeys](https://github.com/AlbayrakBurak/ReplyVeys) | C#, .NET Framework, Outlook VSTO | An Outlook reply-drafting prototype with Ribbon integration and a replaceable mock reply provider |
+| [CentrioConfig](https://github.com/AlbayrakBurak/CentrioConfig) | .NET 8, MongoDB, React | Typed configuration reads, immutable caching, periodic refresh and an admin API/UI |
+| [AutomationExercise](https://github.com/AlbayrakBurak/automationexercise-TestAutomation) | Java, Selenium, TestNG, Allure | Page Object Model, UI test scenarios and test documentation |
+| [Shot Merger](https://github.com/AlbayrakBurak/Shot-Merger-Clone-Game) | Unity, C# | Player movement, collectible stacking, timed shooting and collision-driven gameplay |
 
-My experience spans across **RPA, backend systems, mobile, desktop and web development**, allowing me to approach problems from both a **technical and product perspective**.
+The repositories cover independent products, focused prototypes and learning projects. Each README includes the project scope and useful code entry points.
 
-I don’t just write code — I design systems, optimize processes and build applications that are meant to be **used in real-world scenarios**.
+## Mobile products
 
-* ⚙️ Strong background in **automation (RPA) and backend systems**
-* 🧠 Actively working with **AI integrations (LLMs, automation intelligence, data-driven insights)**
-* 🌍 Building products with **global scalability and multi-language support**
-* 🏗️ Prefer **owning infrastructure and backend logic** instead of relying heavily on third-party services
-* 🚀 Focused on **execution, shipping products and continuous improvement**
-* 🌍 Currently scaling: **[FalaFal - Astrology & Fortune Telling](https://play.google.com/store/apps/details?id=com.veyscode.falafal)**
+- **[FalFal — Google Play](https://play.google.com/store/apps/details?id=com.veyscode.falafal):** a published Flutter mobile application. Its source code is private.
+- **[Personal Assistant](https://github.com/AlbayrakBurak/Personal-Assistant-App):** a public Flutter project for working-hour and budget tracking with local persistence.
 
----
-## 💻 Technical Skills
+Explore the full repository list for more Unity games, REST API tests and earlier React projects.
 
-### Full Stack Development
+## Technical background
 
-* **Frontend:** React, JavaScript, HTML, CSS
-* **Backend:** Java Spring Boot, ASP.NET Core, .NET, Python, Go
-* **Desktop:** WPF, WinForms
-* **Mobile:** Flutter, Unity
+| Context | Technologies |
+| --- | --- |
+| Professional software and automation work | C#, .NET, WPF, DevExpress XAF/Blazor, SQL, Playwright, custom automation activities |
+| Independent web and backend projects | Java / Spring Boot, Go, React / TypeScript, PostgreSQL, MongoDB |
+| Independent mobile and game projects | Flutter / Dart, Unity / C# |
+| Testing projects | Selenium, TestNG, REST Assured, Allure |
 
-### RPA & QA
+Additional training: UiPath Academy — Automation Developer Professional.
 
-* UiPath Certified
-* Selenium (QA Automation)
-* Process analysis & optimization
-
----
-
-### 🗄️ Databases
-
-[<img align="left" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" />][mySQL]
-[<img align="left" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" />][mongoDB]
-[<img align="left" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-plain-wordmark.svg"/>][postgresql]
-[<img align="left" width="26px" src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-plain-wordmark.svg"/>][firebase]
-[<img align="left" width="26px" src="https://upload.wikimedia.org/wikipedia/en/thumb/6/68/Oracle_SQL_Developer_logo.svg/800px-Oracle_SQL_Developer_logo.svg.png"/>][OracleSQL] <br/><br/>
-
----
-
-## 🎨 Design & Tools
-
-[<img align="left" width="26px" src="https://w7.pngwing.com/pngs/322/576/png-transparent-blender-3d-computer-graphics-texture-mapping-computer-software-animation-blender-3d-computer-graphics-text-orange-thumbnail.png" />][Blender] <br/><br/>
-
----
-
-## ⚡ Philosophy
-
-> Execution beats ideas. Ship fast, learn faster.
-
----
-
-[Blender]: https://www.blender.org/
-[mongoDB]: https://www.mongodb.com/
-[postgresql]: https://www.postgresql.org/
-[firebase]: https://firebase.google.com/
-[mySQL]: https://www.mysql.com/
-[OracleSQL]: https://www.oracle.com/database/sqldeveloper/
