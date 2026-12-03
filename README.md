@@ -23,6 +23,7 @@ The repositories cover independent products, focused prototypes and learning pro
 ## Mobile products
 
 - **[FalFal — Google Play](https://play.google.com/store/apps/details?id=com.veyscode.falafal):** a published Flutter mobile application. Its source code is private.
+- **[Rüya İzleri — Google Play](https://play.google.com/store/apps/details?id=com.veyscode.ruyaizleri):** a published mobile app for dream journaling, interpretation and personal insights. Its source code is private.
 - **[Personal Assistant](https://github.com/AlbayrakBurak/Personal-Assistant-App):** a public Flutter project for working-hour and budget tracking with local persistence.
 
 Explore the full repository list for more Unity games, REST API tests and earlier React projects.
